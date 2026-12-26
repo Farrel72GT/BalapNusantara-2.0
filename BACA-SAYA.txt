@@ -1,0 +1,18 @@
+BALAP NUSANTARA - Deploy Vercel + Akun + Mabar Online
+
+A. Supabase (untuk akun, simpan data, dan Mabar)
+1. Buat project di supabase.com.
+2. Buka SQL Editor, tempel isi supabase.sql, lalu Run.
+3. Authentication > Sign In / Providers > Email: matikan "Confirm email" agar bisa langsung masuk.
+4. Salin Project URL dan anon/publishable key ke config.js.
+
+B. Vercel
+1. Unggah isi folder ini ke repository GitHub, lalu Import di vercel.com.
+2. Framework Preset: Other. Tanpa build command. Deploy.
+
+C. Mabar
+Tiap pemain Masuk > "Mabar Online" > satu orang Buat room, lainnya masukkan kode > host Mulai (2-4 pemain).
+
+Catatan: tanpa config.js terisi, game berjalan sebagai tamu (tanpa akun/Mabar).
+Koin dan RR dihitung di HP pemain, jadi masih bisa dicurangi; hasil Mabar belum divalidasi server.
+Paket Vercel ini tidak memakai server.js.
