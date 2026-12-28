@@ -1,6 +1,6 @@
 // Balap Nusantara: panel kategori di tengah lobby, dan teks Credits
 (function(){
-const CREDIT='Game dibuat oleh seorang mahasiswa S1 informatika Universitas Raden Mas Said Surakarta yang bernama Farrel Ardika Nugraha';
+const CREDIT='Game dibuat oleh seorang mahasiswa S1 informatika Universitas Islam Negeri Raden Mas Said Surakarta yang bernama Farrel Ardika Nugraha.';
 const css=document.createElement('style');css.textContent=`#kat{position:fixed;z-index:6;top:19%;bottom:7%;width:min(34vw,340px);display:none;flex-direction:column;background:#2a140ef2;border:2px solid #ffd76a;border-radius:14px;box-shadow:0 6px 24px #000a;color:#fff;box-sizing:border-box;overflow:hidden}
 #kath{display:flex;justify-content:space-between;align-items:center;flex:none;padding:4px 6px 4px 14px;background:#7a1610;color:#ffd76a;font-size:15px}#kath button{margin:0;padding:4px 12px}
 #kati{flex:1;overflow-y:auto;touch-action:pan-y;padding:10px;text-align:center}#kati button,#kati select{touch-action:pan-y}#kati button{margin:4px}#kati select{width:92%;margin:4px 0}#kati>div:not([hidden]){display:block}
